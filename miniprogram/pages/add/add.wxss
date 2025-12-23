@@ -1,0 +1,123 @@
+/* pages/add/add.wxss */
+.container {
+  padding: 30rpx;
+  min-height: 100vh;
+}
+
+/* 表单卡片 */
+.form-card {
+  background-color: white;
+  border-radius: 20rpx;
+  padding: 40rpx;
+  margin-bottom: 30rpx;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.08);
+}
+
+.form-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 30rpx;
+  text-align: center;
+}
+
+/* 输入框组 */
+.form-group {
+  position: relative;
+  margin-bottom: 30rpx;
+}
+
+.input-area {
+  width: 100%;
+  min-height: 200rpx;
+  padding: 24rpx;
+  font-size: 30rpx;
+  line-height: 1.6;
+  border: 2rpx solid #eee;
+  border-radius: 12rpx;
+  box-sizing: border-box;
+  background-color: #fafafa;
+}
+
+.input-counter {
+  position: absolute;
+  right: 20rpx;
+  bottom: -40rpx;
+  font-size: 24rpx;
+  color: #999;
+}
+
+/* 快捷标签 */
+.quick-tags {
+  margin-top: 50rpx;
+  margin-bottom: 40rpx;
+}
+
+.tag-label {
+  font-size: 26rpx;
+  color: #666;
+  margin-bottom: 16rpx;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+}
+
+.tag {
+  padding: 12rpx 24rpx;
+  background-color: #f0f9ff;
+  color: #1aad19;
+  font-size: 26rpx;
+  border-radius: 30rpx;
+  border: 2rpx solid #e0f5e0;
+}
+
+/* 按钮组 */
+.btn-group {
+  display: flex;
+  gap: 20rpx;
+  margin-top: 40rpx;
+}
+
+.btn {
+  flex: 1;
+  height: 88rpx;
+  line-height: 88rpx;
+  font-size: 32rpx;
+  border-radius: 12rpx;
+  border: none;
+}
+
+.btn-cancel {
+  background-color: #f5f5f5;
+  color: #666;
+}
+
+.btn-submit {
+  background: linear-gradient(135deg, #1aad19 0%, #0f8c13 100%);
+  color: white;
+}
+
+/* 提示卡片 */
+.tip-card {
+  background-color: #fffbf0;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  border-left: 6rpx solid #ffa500;
+}
+
+.tip-title {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #ff8c00;
+  margin-bottom: 20rpx;
+}
+
+.tip-item {
+  font-size: 26rpx;
+  color: #666;
+  line-height: 2;
+  padding-left: 10rpx;
+}

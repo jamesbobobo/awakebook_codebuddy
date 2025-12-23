@@ -1,0 +1,192 @@
+/* pages/index/index.wxss */
+
+/* 统计卡片 */
+.stats-card {
+  background: linear-gradient(135deg, #1aad19 0%, #0f8c13 100%);
+  border-radius: 20rpx;
+  padding: 40rpx 30rpx;
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 30rpx;
+  box-shadow: 0 8rpx 24rpx rgba(26, 173, 25, 0.3);
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+}
+
+.stat-number {
+  font-size: 48rpx;
+  font-weight: bold;
+  margin-bottom: 8rpx;
+}
+
+.stat-number.active {
+  color: #ffd700;
+}
+
+.stat-number.done {
+  color: #90EE90;
+}
+
+.stat-label {
+  font-size: 24rpx;
+  opacity: 0.9;
+}
+
+/* 筛选标签 */
+.filter-tabs {
+  display: flex;
+  background-color: white;
+  border-radius: 12rpx;
+  padding: 8rpx;
+  margin-bottom: 30rpx;
+}
+
+.tab {
+  flex: 1;
+  text-align: center;
+  padding: 16rpx 0;
+  font-size: 28rpx;
+  color: #666;
+  border-radius: 8rpx;
+  transition: all 0.3s;
+}
+
+.tab.active {
+  background-color: #1aad19;
+  color: white;
+  font-weight: bold;
+}
+
+/* 待办列表 */
+.todo-list {
+  margin-bottom: 120rpx;
+}
+
+.todo-item {
+  background-color: white;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 2rpx 16rpx rgba(0, 0, 0, 0.05);
+  transition: all 0.3s;
+}
+
+.todo-item.done {
+  opacity: 0.6;
+}
+
+.todo-item.done .todo-title {
+  text-decoration: line-through;
+  color: #999;
+}
+
+/* 复选框 */
+.checkbox {
+  width: 44rpx;
+  height: 44rpx;
+  border: 3rpx solid #ddd;
+  border-radius: 50%;
+  margin-right: 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.todo-item.done .checkbox {
+  background-color: #1aad19;
+  border-color: #1aad19;
+}
+
+.icon-check {
+  color: white;
+  font-size: 28rpx;
+  font-weight: bold;
+}
+
+/* 内容区 */
+.todo-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.todo-title {
+  font-size: 32rpx;
+  color: #333;
+  margin-bottom: 8rpx;
+  word-break: break-all;
+}
+
+.todo-time {
+  font-size: 24rpx;
+  color: #999;
+}
+
+/* 删除按钮 */
+.delete-btn {
+  width: 60rpx;
+  height: 60rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.icon-delete {
+  font-size: 40rpx;
+}
+
+/* 空状态 */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 120rpx 0;
+}
+
+.empty-icon {
+  font-size: 120rpx;
+  margin-bottom: 30rpx;
+}
+
+.empty-text {
+  font-size: 32rpx;
+  color: #666;
+  margin-bottom: 16rpx;
+}
+
+.empty-hint {
+  font-size: 24rpx;
+  color: #999;
+}
+
+/* 添加按钮 */
+.add-btn {
+  position: fixed;
+  bottom: 100rpx;
+  right: 40rpx;
+  width: 100rpx;
+  height: 100rpx;
+  background: linear-gradient(135deg, #1aad19 0%, #0f8c13 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8rpx 24rpx rgba(26, 173, 25, 0.4);
+  z-index: 100;
+}
+
+.add-icon {
+  color: white;
+  font-size: 60rpx;
+  font-weight: 300;
+  line-height: 1;
+}

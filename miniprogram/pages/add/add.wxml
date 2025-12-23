@@ -1,0 +1,50 @@
+<!-- pages/add/add.wxml -->
+<view class="container">
+  <view class="form-card">
+    <view class="form-title">📝 新建待办</view>
+    
+    <!-- 输入框 -->
+    <view class="form-group">
+      <textarea 
+        class="input-area" 
+        placeholder="请输入待办事项..." 
+        maxlength="200"
+        value="{{todoTitle}}"
+        bindinput="onInput"
+        auto-height
+        focus="{{true}}"
+      ></textarea>
+      <view class="input-counter">{{todoTitle.length}}/200</view>
+    </view>
+
+    <!-- 快捷标签 -->
+    <view class="quick-tags">
+      <view class="tag-label">快捷添加：</view>
+      <view class="tags">
+        <view 
+          class="tag" 
+          wx:for="{{quickTags}}" 
+          wx:key="index"
+          bindtap="selectTag"
+          data-tag="{{item}}"
+        >
+          {{item}}
+        </view>
+      </view>
+    </view>
+
+    <!-- 按钮组 -->
+    <view class="btn-group">
+      <button class="btn btn-cancel" bindtap="cancel">取消</button>
+      <button class="btn btn-submit" bindtap="submit">添加</button>
+    </view>
+  </view>
+
+  <!-- 提示卡片 -->
+  <view class="tip-card">
+    <view class="tip-title">💡 小贴士</view>
+    <view class="tip-item">• 清晰描述任务，便于后续查看</view>
+    <view class="tip-item">• 可以使用快捷标签快速输入</view>
+    <view class="tip-item">• 支持最多 200 个字符</view>
+  </view>
+</view>
